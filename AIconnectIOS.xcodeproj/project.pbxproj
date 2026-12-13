@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		3834080130CE9FD100070C75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3834072130CE9FD000070C75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3834072830CE9FD000070C75;
+			remoteInfo = AIconnectIOS;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		3834072930CE9FD000070C75 /* AIconnectIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIconnectIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3834080230CE9FD100070C75 /* AIconnectIOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIconnectIOSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = AIconnectIOS;
 			sourceTree = "<group>";
 		};
+		3834080330CE9FD100070C75 /* AIconnectIOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AIconnectIOSTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		3834072630CE9FD000070C75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3834080430CE9FD100070C75 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				3834072B30CE9FD000070C75 /* AIconnectIOS */,
+				3834080330CE9FD100070C75 /* AIconnectIOSTests */,
 				3834072A30CE9FD000070C75 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				3834072930CE9FD000070C75 /* AIconnectIOS.app */,
+				3834080230CE9FD100070C75 /* AIconnectIOSTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +95,29 @@
 			productReference = 3834072930CE9FD000070C75 /* AIconnectIOS.app */;
 			productType = "com.apple.product-type.application";
 		};
+		3834080530CE9FD100070C75 /* AIconnectIOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3834080A30CE9FD100070C75 /* Build configuration list for PBXNativeTarget "AIconnectIOSTests" */;
+			buildPhases = (
+				3834080630CE9FD100070C75 /* Sources */,
+				3834080430CE9FD000070C75 /* Frameworks */,
+				3834080730CE9FD100070C75 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3834080830CE9FD100070C75 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3834080330CE9FD100070C75 /* AIconnectIOSTests */,
+			);
+			name = AIconnectIOSTests;
+			packageProductDependencies = (
+			);
+			productName = AIconnectIOSTests;
+			productReference = 3834080230CE9FD100070C75 /* AIconnectIOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +130,10 @@
 				TargetAttributes = {
 					3834072830CE9FD000070C75 = {
 						CreatedOnToolsVersion = 26.0.1;
+					};
+					3834080530CE9FD100070C75 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 3834072830CE9FD000070C75;
 					};
 				};
 			};
@@ -100,12 +152,20 @@
 			projectRoot = "";
 			targets = (
 				3834072830CE9FD000070C75 /* AIconnectIOS */,
+				3834080530CE9FD100070C75 /* AIconnectIOSTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		3834072730CE9FD000070C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3834080730CE9FD100070C75 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +182,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		3834080630CE9FD100070C75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3834080830CE9FD100070C75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3834072830CE9FD000070C75 /* AIconnectIOS */;
+			targetProxy = 3834080130CE9FD100070C75 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		3834073230CE9FD100070C75 /* Debug */ = {
@@ -310,6 +385,50 @@
 			};
 			name = Release;
 		};
+		3834080B30CE9FD100070C75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QC44D63L54;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rs.AIconnectIOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIconnectIOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIconnectIOS";
+			};
+			name = Debug;
+		};
+		3834080C30CE9FD100070C75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QC44D63L54;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = rs.AIconnectIOSTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIconnectIOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIconnectIOS";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +446,15 @@
 			buildConfigurations = (
 				3834073530CE9FD100070C75 /* Debug */,
 				3834073630CE9FD100070C75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3834080A30CE9FD100070C75 /* Build configuration list for PBXNativeTarget "AIconnectIOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3834080B30CE9FD100070C75 /* Debug */,
+				3834080C30CE9FD100070C75 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
